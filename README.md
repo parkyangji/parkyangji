@@ -23,5 +23,5 @@
 
 
 ### 🔥 GitHub Stats
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=parkyangji&show_icons=true&theme=default)
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=parkyangji&show_icons=true&theme=default&v=1)
 
